@@ -1,0 +1,26 @@
+# Build
+/target
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit these)
+config.json
+*.key
+*.pem
+.env
+.env.*
+
+# Cache
+/cache/
+*.cache
